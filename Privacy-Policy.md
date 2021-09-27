@@ -1,6 +1,6 @@
 ### Mobile App: SGSayMyBus
 
-Policy: The app is created with public api from LandTransport.com. Camera and microphone sensors on the devices are purely used to provide the functionality on the app and no data from the sensors are harvested for other purposes. 
+Policy: The app is created with public api from Land Transport Authority Datamall. Camera and microphone sensors on the devices are purely used to provide the functionality on the app and no data from the sensors are harvested for other purposes. 
 
 Advertising: The app may in the future provide advertisement for the purpose of funding the development of the app. That is all. 
 
